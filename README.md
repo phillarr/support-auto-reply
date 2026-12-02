@@ -2,11 +2,9 @@
 
 Let AI read each customer support email, check it against your knowledge base, and decide: reply with the answer, ask for the missing detail, or escalate it to your team.
 
-<!-- Once the video is published, add the badge and thumbnail (and whitelist thumbnail.jpg):
-[![Watch the video](https://img.shields.io/badge/YouTube-Watch%20the%20walkthrough-red?logo=youtube)](<VIDEO_URL>)
+[![Watch the video](https://img.shields.io/badge/YouTube-Watch%20the%20walkthrough-red?logo=youtube)](https://www.youtube.com/watch?v=jnW8Jsi7C3U)
 
-[![Watch the video on YouTube](thumbnail.jpg)](<VIDEO_URL>)
--->
+[![Watch the video on YouTube](thumbnail.jpg)](https://www.youtube.com/watch?v=jnW8Jsi7C3U)
 
 Example escalation posted to the team channel (fictional demo data):
 
